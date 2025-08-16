@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrousel responsive avec resize</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #111;
+    }
+
+    .carousel-container {
+      width: 100%;
+      max-width: 1200px; /* largeur max */
+      aspect-ratio: 2 / 1; /* garde un format 1200x600 */
+      overflow: hidden;
+      position: relative;
+    }
+
+    .carousel-track {
+      display: flex;
+      width: 100%; /* 6 images */
+      height: 100%;
+      animation: slide 24s infinite;
+    }
+
+    .carousel-slide {
+      flex: 0 0 100%;
+      height: 100%;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 70%;
+      object-fit: cover; /* remplissage sans déformation */
+      display: block;
+    }
+
+    /* Animation : 3s fixe + 1s balayage rapide */
+    @keyframes slide {
+      0%   { transform: translateX(0%); }
+      12.5% { transform: translateX(0%); }        
+      16.5% { transform: translateX(-100%); }     
+      29%  { transform: translateX(-100%); }      
+      33%  { transform: translateX(-200%); }      
+      46%  { transform: translateX(-200%); }
+      50%  { transform: translateX(-300%); }      
+      62.5%{ transform: translateX(-300%); }
+      66.5%{ transform: translateX(-400%); }      
+      79%  { transform: translateX(-400%); }
+      83%  { transform: translateX(-500%); }      
+      95.5%{ transform: translateX(-500%); }
+      100% { transform: translateX(0%); }         
+    }
+  </style>
+</head>
+<body>
+
+<div class="carousel-container">
+  <div class="carousel-track">
+    <!-- Remplace ces URLs par tes images -->
+    <div class="carousel-slide"><img src="https://cdn.myportfolio.com/bd3cf52c-3e49-45f9-ab52-ad2ea7600cc4/3cd84789-24c3-4cc8-8f44-ec28eb656a3d_rw_1920.png?h=0f9622b078c86e6c21467a10a6ae5dc6" alt="Image 1"></div>
+    <div class="carousel-slide"><img src="https://cdn.myportfolio.com/bd3cf52c-3e49-45f9-ab52-ad2ea7600cc4/7a577eb5-caf3-481e-86db-2d5f2a456495_rw_1920.jpg?h=3530c1a4e4267d231bbd736cedd6b3b7" alt="Image 2"></div>
+    <div class="carousel-slide"><img src="https://cdn.myportfolio.com/bd3cf52c-3e49-45f9-ab52-ad2ea7600cc4/21e8958f-8547-464c-b9e9-3752a42171df_rw_1920.jpg?h=64778f15b22e4a23ff2649d25d58f246" alt="Image 3"></div>
+    <div class="carousel-slide"><img src="https://cdn.myportfolio.com/bd3cf52c-3e49-45f9-ab52-ad2ea7600cc4/6bbfa3fc-2cff-4256-9f3e-0c605fa6721a_rw_1920.PNG?h=c77c0f7294370fd5c1f6c1939ff2b2f7" alt="Image 4"></div>
+    <div class="carousel-slide"><img src="https://cdn.myportfolio.com/bd3cf52c-3e49-45f9-ab52-ad2ea7600cc4/eb09d653-5909-4481-b997-fcf36f0f97a2_rw_1920.PNG?h=596477c8d782cf328e7b0f7b6aebefa0" alt="Image 5"></div>
+    <div class="carousel-slide"><img src="https://cdn.myportfolio.com/bd3cf52c-3e49-45f9-ab52-ad2ea7600cc4/93f17592-7938-4915-9c7d-7c3411ccb2de_rw_1920.png?h=f87a32365d6904ba15272c38c5388b80" alt="Image 6"></div>
+  </div>
+</div>
+
+</body>
+</html>
